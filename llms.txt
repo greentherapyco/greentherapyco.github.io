@@ -1,0 +1,31 @@
+# Green Therapy Co.
+
+> Green Therapy Co. is a contemporary vegetarian kitchen rooted in fresh ingredients, in-house craftsmanship and flavours inspired by the world. Wholesome. Fresh. Feel good.
+
+Green Therapy Co. is an all-vegetarian food brand. Breads (focaccia, multigrain loaf, pita, pizza dough), dips and spreads (hummus, guacamole, pestos, tzatziki, harissa), tahinis, vinaigrettes, sauces, granola, baked falafel, pickles and nut milks are made in its own kitchen. Vegan versions of many dishes are available, and Jain versions on request.
+
+- Website: https://www.greentherapycompany.com
+- Order online (delivery and pickup): https://order.greentherapycompany.com
+- Hours: Every day, 11 am to 12 am (midnight)
+- Contact: contactus@greentherapycompany.com
+
+## Pages
+- [Menu](https://www.greentherapycompany.com/menu): the full menu with prices in INR and vegan/Jain marks
+- [Strawberry special](https://www.greentherapycompany.com/menu/strawberry-special): Fresh strawberries, for as long as the season lasts.
+- [Smoothie bowls](https://www.greentherapycompany.com/menu/smoothie-bowls): Blended to order with milk and yoghurt. Swap to our own cashew milk (+50) or almond milk (+70).
+- [Toasts](https://www.greentherapycompany.com/menu/toasts): On multigrain sourdough. Jain on request.
+- [Sandwiches and Wraps](https://www.greentherapycompany.com/menu/sandwiches-and-wraps): On our own focaccia or multigrain, or a whole wheat tortilla. Multigrain sourdough +50. Almond wrap +120.
+- [Bowls](https://www.greentherapycompany.com/menu/bowls): Warm grains with our own dips and dressings.
+- [Salads](https://www.greentherapycompany.com/menu/salads): Jain on request. Or build your own from our base, toppings and dressings, 349.
+- [Multigrain pizzas](https://www.greentherapycompany.com/menu/multigrain-pizza): Nine inches, on our own multigrain thin crust. Vegan versions use plant-based cheese. Jain on request.
+- [Nibbles](https://www.greentherapycompany.com/menu/nibbles): For the table, or just for you.
+- [Smoothies and Juices](https://www.greentherapycompany.com/menu/smoothies-and-juices): Smoothies with milk and yoghurt, or our own cashew or almond milk. Juices cold-pressed. No added sugar in any of them: the sweetness comes from the fruit and dates.
+- [Made in-house](https://www.greentherapycompany.com/made-in-house): everything made in our own kitchen
+- [Our story](https://www.greentherapycompany.com/our-story): purpose, vision, mission and principles
+- [Group orders](https://www.greentherapycompany.com/group-orders): office lunches and gatherings
+- [Careers](https://www.greentherapycompany.com/careers): working at Green Therapy Co.
+- [Connect with us](https://www.greentherapycompany.com/connect): email, phone, WhatsApp and social links
+- [FAQ](https://www.greentherapycompany.com/faq): common questions
+
+## Optional
+- [Full menu as text](https://www.greentherapycompany.com/llms-full.txt)
